@@ -7,8 +7,7 @@ let page_data =
     {
         id: 2,
         image_src: "https://lh3.googleusercontent.com/d/19qcb0TvdqgnInBk1E0mQY2Hs7KMxZshj?authuser=1/view",
-        prompt: `Use exactly same face for reference
-Create an image of a Ultra realistic fashion editorial, model (use my face)in a white transparent mirror work kurta , voluminous hair, posing indoors, he has firework in his hand , foreground blurred circular bokeh glow from decorative bulbs.
+        prompt: `Use exactly same face for reference Create an image of a Ultra realistic fashion editorial, model (use my face)in a white transparent mirror work kurta , voluminous hair, posing indoors, he has firework in his hand , foreground blurred circular bokeh glow from decorative bulbs.
 Background: Minimal indoor festive corner with beige walls, blurred flowers on a side table, subtle golden sparkle in air. cinematic studio light,Camera setup: 50mm lens, waist-up portrait. photography`
     },
     {
